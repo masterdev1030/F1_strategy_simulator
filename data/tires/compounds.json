@@ -1,0 +1,7 @@
+{
+  "soft": {"base_grip": 1.0, "degradation_rate": 0.035, "cliff_lap": 20, "color": "#FF0000", "optimal_temp_range": [90, 110]},
+  "medium": {"base_grip": 0.95, "degradation_rate": 0.020, "cliff_lap": 30, "color": "#FFD700", "optimal_temp_range": [80, 105]},
+  "hard": {"base_grip": 0.90, "degradation_rate": 0.012, "cliff_lap": 45, "color": "#FFFFFF", "optimal_temp_range": [75, 100]},
+  "intermediate": {"base_grip": 0.85, "degradation_rate": 0.018, "cliff_lap": 35, "color": "#00AA00", "optimal_temp_range": [50, 80]},
+  "wet": {"base_grip": 0.75, "degradation_rate": 0.015, "cliff_lap": 40, "color": "#0066FF", "optimal_temp_range": [40, 70]}
+}

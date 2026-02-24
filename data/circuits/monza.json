@@ -1,0 +1,13 @@
+{
+  "name": "Monza",
+  "country": "Italy",
+  "total_laps": 53,
+  "pit_loss_time": 22.5,
+  "tire_stress": 0.35,
+  "overtaking_difficulty": 0.3,
+  "sectors": [
+    {"name": "Sector 1", "base_time": 26.8, "corner_count": 3, "has_drs": true},
+    {"name": "Sector 2", "base_time": 27.2, "corner_count": 4, "has_drs": true},
+    {"name": "Sector 3", "base_time": 26.0, "corner_count": 4, "has_drs": false}
+  ]
+}

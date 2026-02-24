@@ -1,0 +1,13 @@
+{
+  "name": "Silverstone",
+  "country": "United Kingdom",
+  "total_laps": 52,
+  "pit_loss_time": 21.0,
+  "tire_stress": 0.7,
+  "overtaking_difficulty": 0.5,
+  "sectors": [
+    {"name": "Sector 1", "base_time": 28.5, "corner_count": 5, "has_drs": true},
+    {"name": "Sector 2", "base_time": 30.1, "corner_count": 6, "has_drs": false},
+    {"name": "Sector 3", "base_time": 28.8, "corner_count": 7, "has_drs": true}
+  ]
+}

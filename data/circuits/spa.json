@@ -1,0 +1,13 @@
+{
+  "name": "Spa-Francorchamps",
+  "country": "Belgium",
+  "total_laps": 44,
+  "pit_loss_time": 23.0,
+  "tire_stress": 0.55,
+  "overtaking_difficulty": 0.4,
+  "sectors": [
+    {"name": "Sector 1", "base_time": 33.2, "corner_count": 5, "has_drs": true},
+    {"name": "Sector 2", "base_time": 36.8, "corner_count": 7, "has_drs": false},
+    {"name": "Sector 3", "base_time": 27.5, "corner_count": 4, "has_drs": true}
+  ]
+}

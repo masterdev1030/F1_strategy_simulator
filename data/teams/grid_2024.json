@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Red Bull Racing",
+    "car": {"power_unit": 0.96, "aero_efficiency": 0.97, "reliability": 0.90, "drag": 0.30},
+    "pit_crew_time": 2.2,
+    "drivers": [
+      {"name": "Max Verstappen", "number": 1, "skill": 0.97, "consistency": 0.95, "aggression": 0.88},
+      {"name": "Sergio Perez", "number": 11, "skill": 0.85, "consistency": 0.78, "aggression": 0.70}
+    ]
+  },
+  {
+    "name": "Ferrari",
+    "car": {"power_unit": 0.95, "aero_efficiency": 0.93, "reliability": 0.85, "drag": 0.33},
+    "pit_crew_time": 2.4,
+    "drivers": [
+      {"name": "Charles Leclerc", "number": 16, "skill": 0.93, "consistency": 0.88, "aggression": 0.82},
+      {"name": "Carlos Sainz", "number": 55, "skill": 0.90, "consistency": 0.90, "aggression": 0.72}
+    ]
+  },
+  {
+    "name": "Mercedes",
+    "car": {"power_unit": 0.93, "aero_efficiency": 0.91, "reliability": 0.92, "drag": 0.34},
+    "pit_crew_time": 2.3,
+    "drivers": [
+      {"name": "Lewis Hamilton", "number": 44, "skill": 0.94, "consistency": 0.93, "aggression": 0.75},
+      {"name": "George Russell", "number": 63, "skill": 0.91, "consistency": 0.89, "aggression": 0.78}
+    ]
+  },
+  {
+    "name": "McLaren",
+    "car": {"power_unit": 0.92, "aero_efficiency": 0.94, "reliability": 0.88, "drag": 0.32},
+    "pit_crew_time": 2.5,
+    "drivers": [
+      {"name": "Lando Norris", "number": 4, "skill": 0.92, "consistency": 0.88, "aggression": 0.80},
+      {"name": "Oscar Piastri", "number": 81, "skill": 0.89, "consistency": 0.87, "aggression": 0.74}
+    ]
+  },
+  {
+    "name": "Aston Martin",
+    "car": {"power_unit": 0.88, "aero_efficiency": 0.87, "reliability": 0.89, "drag": 0.36},
+    "pit_crew_time": 2.6,
+    "drivers": [
+      {"name": "Fernando Alonso", "number": 14, "skill": 0.91, "consistency": 0.94, "aggression": 0.76},
+      {"name": "Lance Stroll", "number": 18, "skill": 0.82, "consistency": 0.75, "aggression": 0.68}
+    ]
+  },
+  {
+    "name": "Alpine",
+    "car": {"power_unit": 0.86, "aero_efficiency": 0.85, "reliability": 0.83, "drag": 0.38},
+    "pit_crew_time": 2.7,
+    "drivers": [
+      {"name": "Pierre Gasly", "number": 10, "skill": 0.86, "consistency": 0.84, "aggression": 0.77},
+      {"name": "Esteban Ocon", "number": 31, "skill": 0.84, "consistency": 0.82, "aggression": 0.73}
+    ]
+  },
+  {
+    "name": "Williams",
+    "car": {"power_unit": 0.84, "aero_efficiency": 0.82, "reliability": 0.86, "drag": 0.40},
+    "pit_crew_time": 2.8,
+    "drivers": [
+      {"name": "Alex Albon", "number": 23, "skill": 0.86, "consistency": 0.85, "aggression": 0.71},
+      {"name": "Logan Sargeant", "number": 2, "skill": 0.78, "consistency": 0.72, "aggression": 0.65}
+    ]
+  },
+  {
+    "name": "AlphaTauri",
+    "car": {"power_unit": 0.85, "aero_efficiency": 0.83, "reliability": 0.84, "drag": 0.39},
+    "pit_crew_time": 2.7,
+    "drivers": [
+      {"name": "Yuki Tsunoda", "number": 22, "skill": 0.84, "consistency": 0.79, "aggression": 0.82},
+      {"name": "Daniel Ricciardo", "number": 3, "skill": 0.85, "consistency": 0.80, "aggression": 0.74}
+    ]
+  },
+  {
+    "name": "Alfa Romeo",
+    "car": {"power_unit": 0.83, "aero_efficiency": 0.81, "reliability": 0.82, "drag": 0.41},
+    "pit_crew_time": 2.9,
+    "drivers": [
+      {"name": "Valtteri Bottas", "number": 77, "skill": 0.85, "consistency": 0.88, "aggression": 0.62},
+      {"name": "Guanyu Zhou", "number": 24, "skill": 0.80, "consistency": 0.78, "aggression": 0.67}
+    ]
+  },
+  {
+    "name": "Haas",
+    "car": {"power_unit": 0.82, "aero_efficiency": 0.80, "reliability": 0.80, "drag": 0.42},
+    "pit_crew_time": 3.0,
+    "drivers": [
+      {"name": "Kevin Magnussen", "number": 20, "skill": 0.82, "consistency": 0.77, "aggression": 0.85},
+      {"name": "Nico Hulkenberg", "number": 27, "skill": 0.83, "consistency": 0.83, "aggression": 0.70}
+    ]
+  }
+]
